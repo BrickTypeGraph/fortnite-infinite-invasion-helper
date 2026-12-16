@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bricktypegraph.github.io/fortnite-infinite-invasion-helper/sitemap.xml
